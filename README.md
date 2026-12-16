@@ -3,7 +3,8 @@
 ### LLM 엔지니어 트랙의 학습 과정을 기록하고 저장합니다.
 
 ##### Aiffel_LLM_study 레포지토리 구조도
-'''bash
+
+''' bash
 Aiffel_LLM_study/
 ├── README.md
 ├── 2026-12/
